@@ -1,0 +1,15 @@
+# Compiled executable & object files
+huff
+*.o
+*.out
+
+# Generated compressed/test files
+*.huf
+restored.txt
+
+# macOS hidden files
+.DS_Store
+
+# IDE folders
+.vscode/
+.idea/
