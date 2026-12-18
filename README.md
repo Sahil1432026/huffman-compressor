@@ -27,6 +27,14 @@ make
 diff samples/sample.txt restored.txt
 ```
 
+**Benchmark with a 10 MB file:**
+```bash
+yes "hello world! huffman compression sample text aaaabbbbcccc." | head -c 10485760 > test10mb.txt
+./huffman -c test10mb.txt test10mb.huf
+./huffman -d test10mb.huf restored10mb.txt
+diff test10mb.txt restored10mb.txt
+```
+
 ## `.huf` File Format
 
 | Section | Size | Description |
